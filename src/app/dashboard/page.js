@@ -78,6 +78,7 @@ const Dashboard = () => {
                         </Button>
                     ) : (
                         <Button variant="outline" onClick={handleLogout}>Sign Out</Button>
+                        
                     )}
                 </div>
             </div>

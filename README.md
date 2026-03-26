@@ -41,7 +41,7 @@ JWT_SECRET=your_jwt_secret
 
 ### Run
 ```bash
-npm run dev
+pnpm dev
 ```
 
 Visit `http://localhost:3000`
